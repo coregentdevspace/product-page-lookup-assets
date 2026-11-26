@@ -1,0 +1,271 @@
+[
+  {
+    "status": "ok",
+    "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid",
+    "canonicalUrl": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid",
+    "shop": "Rothy's",
+    "platform": "shopify",
+    "confidence": "high",
+    "checkedAt": "2026-11-26T16:18:49.739Z",
+    "product": {
+      "name": "The Original Slip On Sneaker - Black Solid",
+      "brand": "Rothy's",
+      "sku": null,
+      "gtin": null,
+      "mpn": null,
+      "category": "Apparel & Accessories > Shoes",
+      "price": 99,
+      "compareAtPrice": 125,
+      "currency": "USD",
+      "priceRange": {
+        "min": 99,
+        "max": 99
+      },
+      "availability": "in_stock",
+      "rating": {
+        "value": 4.6,
+        "count": 17549
+      },
+      "image": "https://cdn.shopify.com/s/files/1/0877/4986/files/006_TheSneaker_Black_pdp_A_b484150f-1fa8-4f8c-b8f8-3580e1e7604c.jpg?v=1788056125",
+      "images": null,
+      "description": null
+    },
+    "variantCount": 17,
+    "variants": [
+      {
+        "title": "Black Solid / 5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "5"
+        },
+        "sku": "006_105_BLK_5",
+        "gtin": "192249020175",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222891917420"
+      },
+      {
+        "title": "Black Solid / 5.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "5.5"
+        },
+        "sku": "006_105_BLK_5.5",
+        "gtin": "192249020182",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912725100"
+      },
+      {
+        "title": "Black Solid / 6",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "6"
+        },
+        "sku": "006_105_BLK_6",
+        "gtin": "192249020199",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912757868"
+      },
+      {
+        "title": "Black Solid / 6.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "6.5"
+        },
+        "sku": "006_105_BLK_6.5",
+        "gtin": "192249020205",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912790636"
+      },
+      {
+        "title": "Black Solid / 7",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "7"
+        },
+        "sku": "006_105_BLK_7",
+        "gtin": "192249020212",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912823404"
+      },
+      {
+        "title": "Black Solid / 7.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "7.5"
+        },
+        "sku": "006_105_BLK_7.5",
+        "gtin": "192249020229",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912856172"
+      },
+      {
+        "title": "Black Solid / 8",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "8"
+        },
+        "sku": "006_105_BLK_8",
+        "gtin": "192249020236",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912888940"
+      },
+      {
+        "title": "Black Solid / 8.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "8.5"
+        },
+        "sku": "006_105_BLK_8.5",
+        "gtin": "192249020243",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912921708"
+      },
+      {
+        "title": "Black Solid / 9",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "9"
+        },
+        "sku": "006_105_BLK_9",
+        "gtin": "192249020250",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912954476"
+      },
+      {
+        "title": "Black Solid / 9.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "9.5"
+        },
+        "sku": "006_105_BLK_9.5",
+        "gtin": "192249020267",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222912987244"
+      },
+      {
+        "title": "Black Solid / 10",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "10"
+        },
+        "sku": "006_105_BLK_10",
+        "gtin": "192249020274",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222913020012"
+      },
+      {
+        "title": "Black Solid / 10.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "10.5"
+        },
+        "sku": "006_105_BLK_10.5",
+        "gtin": "192249020281",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222913052780"
+      },
+      {
+        "title": "Black Solid / 11",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "11"
+        },
+        "sku": "006_105_BLK_11",
+        "gtin": "192249020298",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222913085548"
+      },
+      {
+        "title": "Black Solid / 11.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "11.5"
+        },
+        "sku": "006_105_BLK_11.5",
+        "gtin": "192249020304",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222913118316"
+      },
+      {
+        "title": "Black Solid / 12",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "12"
+        },
+        "sku": "006_105_BLK_12",
+        "gtin": "192249020311",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=12222913151084"
+      },
+      {
+        "title": "Black Solid / 12.5",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "12.5"
+        },
+        "sku": "006_105_BLK_12.5",
+        "gtin": "192249050509",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=29489946984542"
+      },
+      {
+        "title": "Black Solid / 13",
+        "options": {
+          "Color": "Black Solid",
+          "Size": "13"
+        },
+        "sku": "006_105_BLK_13",
+        "gtin": "192249050516",
+        "price": 99,
+        "compareAtPrice": 125,
+        "availability": "in_stock",
+        "url": "https://rothys.com/products/the-original-slip-on-sneaker-black-solid?variant=29489953374302"
+      }
+    ],
+    "truncated": false,
+    "sources": {
+      "variants": "shopify-json",
+      "price": "shopify-json",
+      "currency": "json-ld",
+      "compareAtPrice": "shopify-json",
+      "availability": "shopify-json",
+      "rating": "json-ld",
+      "name": "json-ld",
+      "brand": "json-ld",
+      "category": "json-ld"
+    },
+    "notes": []
+  }
+]
